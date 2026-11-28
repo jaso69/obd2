@@ -1,0 +1,60 @@
+OBD2Desk — Licencia de uso gratuito / Free-use licence
+Copyright (c) 2026 jaso69. Todos los derechos reservados. All rights reserved.
+
+ESPAÑOL
+
+1. Uso gratuito. Puedes descargar, instalar y usar OBD2Desk gratis, en tantos
+   ordenadores como quieras, para uso personal o profesional (también en un
+   taller o empresa).
+
+2. Lo que no está permitido sin permiso por escrito del autor:
+   a) vender, alquilar o cobrar de cualquier forma por OBD2Desk;
+   b) redistribuirlo o publicarlo en otras webs o tiendas (enlaza a la web
+      oficial, https://www.obd2desk.com, en su lugar);
+   c) modificarlo, descompilarlo, desensamblarlo o hacer ingeniería inversa,
+      salvo en lo que la ley aplicable permita expresamente;
+   d) quitar o cambiar los avisos de copyright o de esta licencia.
+
+3. Componentes de terceros. OBD2Desk incluye componentes de otros autores con
+   sus propias licencias (ver TERCEROS.txt). Esta licencia no limita los
+   derechos que esas licencias te dan sobre esos componentes.
+
+4. Sin garantía. OBD2Desk se ofrece «tal cual», sin garantía de ningún tipo.
+   El autor no responde de daños en el vehículo, en el ordenador ni de ningún
+   otro tipo derivados de su uso. Las funciones que escriben en la centralita
+   (adaptación, codificación, ajustes básicos, test de actuadores) se usan
+   bajo tu responsabilidad y con los valores del manual de taller. Las
+   respuestas del asistente de IA son orientativas.
+
+5. Versiones anteriores. Las versiones de OBD2Desk hasta la 1.0.0 (antes
+   «Toledo Diagnosis») se publicaron con licencia MIT; esta licencia se aplica
+   desde la versión 1.0.1.
+
+ENGLISH
+
+1. Free use. You may download, install and use OBD2Desk free of charge, on as
+   many computers as you like, for personal or professional use (including in
+   a workshop or business).
+
+2. Not allowed without the author's written permission:
+   a) selling, renting or charging in any way for OBD2Desk;
+   b) redistributing it or publishing it on other websites or stores (link to
+      the official website, https://www.obd2desk.com, instead);
+   c) modifying, decompiling, disassembling or reverse engineering it, except
+      to the extent expressly permitted by applicable law;
+   d) removing or changing the copyright or licence notices.
+
+3. Third-party components. OBD2Desk includes components by other authors
+   under their own licences (see TERCEROS.txt). This licence does not limit
+   the rights those licences give you over those components.
+
+4. No warranty. OBD2Desk is provided "as is", without warranty of any kind.
+   The author is not liable for any damage to the vehicle, the computer or of
+   any other kind arising from its use. Features that write to the control
+   unit (adaptation, coding, basic settings, output tests) are used at your
+   own risk and with the values from the workshop manual. The AI assistant's
+   answers are for guidance only.
+
+5. Earlier versions. OBD2Desk versions up to 1.0.0 (formerly "Toledo
+   Diagnosis") were released under the MIT licence; this licence applies from
+   version 1.0.1 onwards.
